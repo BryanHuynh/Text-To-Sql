@@ -1,0 +1,12 @@
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:BryanHuynh/Text2Sql-Frontend.git
+[submodule "ml-service"]
+	path = ml-service
+	url = git@github.com:BryanHuynh/Text2Sql-ML-Service.git
+[submodule "db-scripts"]
+	path = db-scripts
+	url = git@github.com:BryanHuynh/Text2Sql-Database-scripts.git
+[submodule "backend"]
+	path = backend
+	url = git@github.com:BryanHuynh/Text2Sql-Springboot-service.git
